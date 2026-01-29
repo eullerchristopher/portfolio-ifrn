@@ -1,0 +1,591 @@
+/*=============== FONT ===============*/
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*=============== CONFIG ===============*/
+
+:root {
+    /* CORES */
+    --preto: #000000;
+    --cinza: #555;
+    --branco: #ffffff;
+    --verde: #359830;
+
+
+    /* TIPOGRAFIA */
+    --font-titulo: "Montserrat", sans-serif;
+    --font-texto: "Poppins", serif;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-texto);
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.main {
+    overflow: hidden;
+}
+
+.btn {
+    padding: 0.75rem 1.8rem;
+    border-radius: 30px;
+    font-size: 0.80rem;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.btn_primario {
+    background: var(--verde);
+    color: var(--branco);
+    box-shadow: 0 10px 25px rgba(47, 158, 65, 0.35);
+}
+
+.btn_primario:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(47, 158, 65, 0.45);
+}
+
+/* =============== HEADER E NAV =============== */
+.header {
+    width: 100%;
+    background-color: var(--branco);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+    z-index: 100;
+    position: sticky;
+    top: 0;
+}
+
+.nav {
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+}
+
+.nav_logo img {
+    height: 60px;
+    cursor: pointer;
+}
+
+.nav_menu {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.nav_list {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+    margin: 0 auto;
+}
+
+.nav_link {
+    text-decoration: none;
+    font-size: 0.95rem;
+    color: var(--preto);
+    font-weight: 500;
+    transition: color 0.3s ease;
+    font-weight: 400;
+}
+
+.nav_link:hover {
+    color: var(--verde);
+}
+
+.nav_icons {
+    display: flex;
+    align-items: center;
+}
+
+.nav_icons a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    border: 2px solid var(--verde);
+    color: var(--verde);
+    padding: 0.5rem 1.2rem;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.nav_icons a:hover {
+    background-color: var(--verde);
+    color: var(--branco);
+}
+
+.nav_toggle,
+.nav_close,
+.nav_logout {
+    display: none;
+}
+
+/* =============== PORTFOLIO =============== */
+.portfolio {
+    background-color: var(--verde);
+    height: 80px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 5px 4px rgba(0, 0, 0, 0.08);
+}
+
+.portfolio_data {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.portfolio_titulo {
+    font-family: var(--font-titulo);
+    color: var(--branco);
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    font-weight: 500;
+}
+
+.portfolio_pesquisar {
+    background: var(--branco);
+    height: 38px;
+    width: 260px;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    gap: 10px;
+}
+
+.portfolio_pesquisar input {
+    border: none;
+    outline: none;
+    flex: 1;
+}
+
+.portfolio_pesquisar i {
+    color: var(--preto);
+    cursor: pointer;
+}
+
+/* =============== CAMPUS =============== */
+
+.campus {
+    padding: 5rem 1rem;
+}
+
+.campus_header {
+    margin-bottom: 4rem;
+}
+
+.campus_header h2 {
+    font-family: var(--font-titulo);
+    font-size: 2.5rem;
+    color: var(--verde);
+    margin-bottom: 1rem;
+}
+
+.campus_header p {
+    font-size: 1.2rem;
+    color: var(--cinza);
+}
+
+.filtros {
+    display: flex;
+    margin-bottom: 2rem;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.filtros select {
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    outline: none;
+    cursor: pointer;
+    background-color: var(--branco);
+    transition: 0.3s;
+}
+
+.filtros select:hover {
+    border-color: var(--verde);
+}
+
+.campus_grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+    justify-content: center;
+}
+
+.campus_card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.20);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background-color: var(--branco);
+    cursor: pointer;
+    width: 320px;
+    min-height: 380px;
+}
+
+.campus_card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.campus_img {
+    width: 100%;
+    height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.campus_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.campus_info {
+    padding: 1.2rem;
+}
+
+.campus_card h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.campus_local {
+    font-size: 0.85rem;
+    color: var(--cinza);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.campus_local i {
+    color: var(--verde);
+}
+
+
+/* =============== FOOTER =============== */
+
+.footer {
+    background-color: var(--verde);
+    padding: 4rem 1rem;
+}
+
+.footer_data {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+
+.footer_left {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.footer_logo h2 {
+    color: var(--branco);
+    font-size: 1.2rem;
+}
+
+.footer_logo p {
+    color: var(--branco);
+    font-size: 0.9rem;
+}
+
+.footer_social {
+    display: flex;
+    gap: 0.8rem;
+}
+
+.footer_social a {
+    width: 38px;
+    height: 38px;
+    border: 1px solid var(--branco);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--branco);
+    transition: 0.3s;
+}
+
+.footer_social a:hover {
+    background: var(--branco);
+    color: var(--verde);
+}
+
+.footer_info p {
+    font-size: 0.9rem;
+    color: var(--branco);
+    margin-bottom: 0.4rem;
+}
+
+/*=============== RESPONSIVIDADE ===============*/
+
+/* Dispositivos móveis (320px a 480px) */
+@media (min-width: 320px) and (max-width: 480px) {
+
+    /* NAV */
+
+    .nav_menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: var(--branco);
+        padding: 5rem 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 2rem;
+        transition: right 0.4s ease;
+        box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .show-menu {
+        right: 0;
+    }
+
+    .nav_list {
+        flex-direction: column;
+        margin: 0;
+        gap: 1.5rem;
+    }
+
+    .nav_icons {
+        margin: 0;
+    }
+
+    .nav_logout {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        color: var(--preto);
+        cursor: pointer;
+        font-weight: 500;
+        padding-top: 1rem;
+        border-top: 1px solid #eee;
+        width: 100%;
+    }
+
+    .nav_toggle {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .nav_close {
+        display: block;
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    /* PORTFOLIO */
+
+    .portfolio_titulo {
+        font-size: 0.8rem;
+    }
+
+    .portfolio_pesquisar {
+        width: 160px;
+        padding: 0 10px;
+        gap: 6px;
+    }
+
+    .portfolio_pesquisar input {
+        min-width: 0;
+        font-size: 0.85rem;
+    }
+
+    .portfolio_pesquisar i {
+        min-width: 20px;
+        font-size: 0.9rem;
+    }
+
+    /* CAMPUS */
+
+    .filtros {
+        flex-wrap: nowrap;
+        font-size: 1rem;
+    }
+
+    .filtros select {
+        font-size: 0.80rem;
+    }
+
+    .campus_header h2 {
+        font-size: 1.4rem; 
+    }
+
+    .campus_header p {
+        font-size: 0.95rem;
+    }
+
+    /* FOOTER */
+
+    .footer_logo h2 {
+        font-size: 0.95rem;
+    }
+
+    .footer_data {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .footer_social {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+
+}
+
+/* iPads e tablets (481px a 768px) */
+@media (min-width: 481px) and (max-width: 768px) {
+
+    /* NAV */
+
+    .nav_menu {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 70%;
+        height: 100vh;
+        background-color: var(--branco);
+        padding: 5rem 2rem;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 2rem;
+        transition: right 0.4s ease;
+        box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .show-menu {
+        right: 0;
+    }
+
+    .nav_list {
+        flex-direction: column;
+        margin: 0;
+        gap: 1.5rem;
+    }
+
+    .nav_link {
+        font-size: 1.2rem;
+    }
+
+    .nav_icons {
+        margin: 0;
+    }
+
+    .nav_logout {
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+        color: var(--preto);
+        cursor: pointer;
+        font-weight: 500;
+        padding-top: 1rem;
+        border-top: 1px solid #eee;
+        width: 100%;
+    }
+
+    .nav_toggle {
+        display: block;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    .nav_close {
+        display: block;
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        font-size: 1.5rem;
+        cursor: pointer;
+    }
+
+    /* CAMPUS */
+
+    .campus_header h2 {
+        font-size: 1.8rem; 
+    }
+
+    .campus_header p {
+        font-size: 1rem;
+    }
+
+    /* FOOTER */
+
+    .footer_logo h2 {
+        font-size: 0.95rem;
+    }
+
+    .footer_data {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .footer_social {
+        justify-content: center;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Notebooks (768px a 1366px) */
+@media (min-width: 769px) and (max-width: 1366px) {}

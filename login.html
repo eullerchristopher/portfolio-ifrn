@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Login</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='assets/styles/login.css'>
+    <link rel="icon" type="image/png" href="assets/img/logo2.png">
+</head>
+
+<body>
+    <!----------------------- HEADER ----------------------->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <div class="nav_logo">
+                <a href="index.html">
+                    <img src="assets/img/logo.png" alt="Logo IFRN">
+                </a>
+            </div>
+
+            <div class="nav_menu" id="nav-menu">
+                <ul class="nav_list">
+                    <li><a href="index.html" class="nav_link">Início</a></li>
+                    <li><a href="campus.html" class="nav_link">Portfolios</a></li>
+                </ul>
+
+                <div class="nav_icons">
+                    <a href="login.html">
+                        <i class="fa-solid fa-user"></i>
+                        <span>Login</span>
+                    </a>
+                </div>
+
+                <div class="nav_logout">
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <span>Logout</span>
+                </div>
+
+                <div class="nav_close" id="nav-close">
+                    <i class="fa-solid fa-x"></i>
+                </div>
+            </div>
+
+            <div class="nav_toggle" id="nav-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!----------------------- FORMS ----------------------->
+    <div class="login_container">
+        <div class="login_forms">
+            <form class="form_login">
+                <h2>Login</h2>
+            
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" placeholder="Digite sua senha" required>
+
+                <button type="submit" class="btn">Entrar</button>
+
+                <p class="cadastro">Não tem uma conta? <a href="cadastro.html">Cadastrar</a></p>
+            </form>
+        </div>
+    </div>
+
+    <!----------------------- SCRIPTS ----------------------->
+    <script src="assets/js/login.js"></script>
+    <script src="https://kit.fontawesome.com/2f89107e0d.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
